@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import profile from '../../public/profile-ps.png'
+import profile from '../../public/Profile.png'
 import { HiOutlineDownload } from "react-icons/hi";
 import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
 
@@ -21,7 +21,7 @@ export default function HomeSection() {
               src={profile}
               alt="Foto de perfil"
               fill
-              className="object-cover rounded-full"
+              className="object-cover object-[center_15%] rounded-full"
               priority
             />
           </div>
@@ -46,8 +46,9 @@ export default function HomeSection() {
             </a>
 
             <a
-              href="/PauloSergioDEV.pdf"
-              download
+              href="https://drive.google.com/file/d/1q8M2gkn_ecX-ft7xLFmbnmYh43hE0seU/view?usp=drive_link"
+              target="_blank"
+              rel='noopener noreferrer'
               className="px-6 py-3 border border-primary text-primary font-semibold rounded-lg hover:bg-primary hover:text-dark transition flex items-center justify-center gap-2"
             >
               <HiOutlineDownload size={20} />
