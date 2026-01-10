@@ -4,9 +4,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@import 'swiper/css';
-@import 'swiper/css/navigation';
-
 body {
   @apply bg-dark text-light font-sans;
 }
