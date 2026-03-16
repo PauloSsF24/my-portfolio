@@ -34,6 +34,14 @@ export default function ProjetosSection() {
       linkSite: 'https://financeapp-travel.streamlit.app/',
       linkCodigo: 'https://github.com/PauloSsF24/finance-controller',
     },
+    {
+      titulo: 'Pokémon Center',
+      descricao:
+        'Sistema completo para registro, monitoramento e controle de Pokémons em Centros Pokémon.',
+      imagem: '/projetos/pokemon-center.png',
+      linkSite: 'https://desafio-pokemon-omega.vercel.app/',
+      linkCodigo: 'https://github.com/PauloSsF24/desafio_pokemon',
+    },
   ];
 
   const hasCarousel = projetos.length >= 3;
